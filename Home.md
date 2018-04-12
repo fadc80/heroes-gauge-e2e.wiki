@@ -1,10 +1,8 @@
-### Overview
+[Gauge][1] is a [BDD][2] automation tool for creating [E2E tests][3] using business language. These tests differ from those created directly with [Protractor][4] which use plain [Typescript][5] code. Let's understand why comparing what a test specification looks like using each approach:
 
-[Gauge][1] is a [BDD][2] — Behavior-driven development — automation tool for creating [E2E tests][3] using business language. These tests differ from those created directly with [Protractor][4] which use plain [Typescript][5] code. Let's understand why comparing what a test specification looks like using each strategy:
+#### Protractor
 
-#### Protractor version
-
-```
+```typescript
 describe('Dashboard Heroes Search', () => {
 
   beforeAll(() => browser.get('/dashboard'));
@@ -16,14 +14,11 @@ describe('Dashboard Heroes Search', () => {
   });
 });
 ```	
+A major drawback of this approach is it requires programming skills. Imagine how hard it would be to talk to our clients about such specifications. In fact, it also uses a BDD approach, but high level behaviour descriptions and test drive code are mixed in.
 
-The major drawback of this E2E test strategy is that it requires programming skills. In fact, it also uses a BDD approach as Gauge does, but high level behaviour descriptions and test drive code are mixed in. Therefore, it is not so clear as it could be. 
+#### Gauge
 
-Note _getPageElements_ in the above example is an utility function that find HTML elements, such as _searchBox_ and _searchResults_. Its implementation was supressed to reduce complexity. 
-
-#### Gauge version
-
-```
+```Marko
 Dashboard Heroes Search
 =======================
 
@@ -36,10 +31,9 @@ Scenario 1: Search Matching One Hero
 * Then I see "1" heroes on the search's result
 * The search's result contains "Narco"
 ```
+As the Gauge version only uses [Markdown][6], test specification like this can be written by non programmers. It is pretty straightforward to get the purpose of the test. By other hand, there is no magic. You still have to teach Gauge to execute steps like `I type "Narco" on the search field`. 
 
-As the Gauge version only uses [Markdown][6] and business language, test specification like this can be written by non programmers. Even not knowing details about Gauge Test Specifications, it is pretty straightforward to get what is the purpose of the test. By other hand, there is no magic. You still have to teach Gauge what steps like _I type "Narco" on the search field_ means. 
-
-At this point, maybe you are saying to yourself  —  so, there is no difference at all. However, here the implementation code is somehow hidden. In realty, it is defined separately using a [Gauge Language Runner][7]. Therefore, test specifications are just test specifications and, consequentlty, much more clear. 
+At this point, you are maybe saying to yourself  —  so, there is no difference at all. However, it is important to note that using the Gauge approach implementation code is somehow hidden. Therefore, test specifications are just test specifications and, consequently, much more clear. 
 
 See [Why Gauge][8] for a more complete list of reasons to use it.
 
