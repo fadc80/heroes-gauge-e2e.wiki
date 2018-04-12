@@ -1,6 +1,6 @@
 ### Topics
 * [Overview][1]
-* [How it works][2]
+* [How It Works][2]
 * [Tutorial 1][3]
 * [Tutorial 2][4]
 * [Tutorial 3][5]
