@@ -33,7 +33,7 @@ Scenario 1: Search Matching One Hero
 ```
 As the Gauge version only uses [Markdown][6], test specification like this can be written by non programmers. It is pretty straightforward to get the purpose of the test. By other hand, there is no magic. You still have to teach Gauge to execute steps like `I type "Narco" on the search field`. 
 
-At this point, you are maybe saying to yourself  —  so, there is no difference at all. However, it is important to note that using the Gauge approach implementation code is somehow hidden. Therefore, test specifications are just test specifications and, consequently, much more clear. 
+At this point, maybe you are  saying to yourself  —  so, there is no difference at all. However, it is important to note that using the Gauge approach implementation code is somehow hidden. Therefore, test specifications are just test specifications and, consequently, much more clear. 
 
 See [Why Gauge][8] for a more complete list of reasons to use it.
 
