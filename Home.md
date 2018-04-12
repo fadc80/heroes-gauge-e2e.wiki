@@ -1,4 +1,4 @@
-[Gauge][1] is a [BDD][2] agnostic automation tool for creating [E2E tests][3]. These tests differ from those created directly with [Protractor][4] which use plain [Typescript][5] code. Let's understand why comparing what a test specification looks like using each approach:
+[Gauge][1] is a [BDD][2] agnostic testing automation tool. It can be used for creating [E2E tests][3]. These tests differ from those created directly with [Protractor][4] which use plain [Typescript][5] code. Let's understand why comparing what a test specification looks like using each approach:
 
 #### Protractor
 
