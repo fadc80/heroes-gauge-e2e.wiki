@@ -1,4 +1,4 @@
-[Gauge][1] is a [BDD][2] automation tool for creating [E2E tests][3] using business language. These tests differ from those created directly with [Protractor][4] which use plain [Typescript][5] code. Let's understand why comparing what a test specification looks like using each approach:
+[Gauge][1] is a [BDD][2] agnostic automation tool for creating [E2E tests][3]. These tests differ from those created directly with [Protractor][4] which use plain [Typescript][5] code. Let's understand why comparing what a test specification looks like using each approach:
 
 #### Protractor
 
@@ -31,7 +31,7 @@ Scenario 1: Search Matching One Hero
 * Then I see "1" heroes on the search's result
 * The search's result contains "Narco"
 ```
-As the Gauge version only uses [Markdown][6], test specification like this can be written by non programmers. It is pretty straightforward to get the purpose of the test. By other hand, there is no magic. You still have to teach Gauge to execute steps like `I type "Narco" on the search field`. 
+As the Gauge version only uses [Markdown][6], test specifications can be written by non programmers. It is pretty straightforward to get the purpose of the above test. By other hand, there is no magic. You still have to teach Gauge to execute steps like `I type "Narco" on the search field`. 
 
 At this point, maybe you are  saying to yourself  —  so, there is no difference at all. However, it is important to note that using the Gauge approach implementation code is somehow hidden. Therefore, test specifications are just test specifications and, consequently, much more clear. 
 
